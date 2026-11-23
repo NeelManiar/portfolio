@@ -184,7 +184,7 @@ export const achievements: Achievement[] = [
   },
   {
     title: "Aryabhata Ganit Challenge",
-    images: ["/images/Aryabhata Ganit Challenge.png", "/images/MAMGIIS.png"],
+    images: ["/images/Aryabhata Ganit Challenge.png", "/images/AB1.jpeg", "/images/MAMGIIS.png"],
     description:
       "Achieved a Top 100 Rank (western region) in annual Mathematics Challenge for High Schoolers in India by the Central Board of Secondary Education (CBSE). Came 1st in the preliminary school selections.",
     badge: "Top 100",
