@@ -1,5 +1,4 @@
 
-
 export type WritingBlock =
   | { type: "paragraph"; text: string }
   | { type: "heading"; text: string }
@@ -24,54 +23,101 @@ export type Writing = {
 // Add new articles inside this array.
 // Keep the newest articles first.
 export const writings: Writing[] = [
-  /*
   {
-    slug: "introduction-to-ai",
-    title: "Understanding Artificial Intelligence",
+    slug: "why-ai-agents-need-sandboxes",
+    title: "Why AI Agents Need Sandboxes: Security Beyond the Prompt",
     date: "7 December 2026",
     category: "Technical Exploration",
-    description: "An exploration of the foundations of artificial intelligence.",
-    tags: ["AI", "Machine Learning"],
+    description:
+      "As AI agents gain access to files, APIs and external services, security must extend beyond the model itself. An exploration of sandboxing, access control and the limitations of runtime security.",
+    tags: [
+      "AI Agents",
+      "AI Security",
+      "Sandboxing",
+      "Prompt Injection",
+      "Access Control",
+    ],
     sources: [
       {
-        label: "IBM — Original video",
-        url: "https://www.youtube.com/",
+        label: "IBM Technology — Original video",
+        url: "https://www.youtube.com/watch?v=iR4Cy-RURbo",
+      },
+      {
+        label: "NVIDIA — OpenShell Architecture",
+        url: "https://docs.nvidia.com/openshell/about/architecture",
+      },
+      {
+        label: "NVIDIA — Sandbox Policies",
+        url: "https://docs.nvidia.com/openshell/dev/how-it-works/policies/overview",
+      },
+      {
+        label: "NVIDIA — OpenShell GitHub",
+        url: "https://github.com/NVIDIA/OpenShell",
       },
     ],
     blocks: [
       {
         type: "paragraph",
-        text: "Write your introduction here.",
-      },
-      {
-        type: "heading",
-        text: "Understanding the fundamentals",
+        text: "AI agents are becoming capable of interacting with files, APIs, terminals and external services. These capabilities make them useful, but also introduce a serious security challenge: what happens when an agent is manipulated into doing something it should not?",
       },
       {
         type: "paragraph",
-        text: "Explain the concept in your own words.",
+        text: "In IBM Technology's video, Why AI Agents Need Sandboxes for Security & Access Control, NVIDIA OpenShell is presented as one approach to this problem. Its central idea is simple: an agent should not have unrestricted access to the environment in which it operates.",
       },
       {
-        type: "list",
-        items: [
-          "First key concept",
-          "Second key concept",
-          "Third key concept",
-        ],
+        type: "heading",
+        text: "Why sandboxing matters",
       },
       {
-        type: "code",
-        language: "python",
-        code: 'print("Hello, AI!")',
+        type: "paragraph",
+        text: "Prompt injection can manipulate an agent through malicious instructions embedded in documents, websites or other content it processes. Even if the model has been instructed to behave safely, it may still attempt an unauthorised action. Sandboxing addresses this by enforcing restrictions outside the model itself.",
       },
       {
-        type: "callout",
-        title: "Key takeaway",
-        text: "Add an important observation here.",
+        type: "paragraph",
+        text: "A sandbox isolates an agent and limits what it can access. Using a default-deny approach, permissions are granted only when explicitly allowed. This can restrict file access, processes and network destinations.",
+      },
+      {
+        type: "heading",
+        text: "Inside NVIDIA OpenShell",
+      },
+      {
+        type: "paragraph",
+        text: "OpenShell combines an isolated execution environment with a supervisor and a gateway. The supervisor enforces security policies, while the gateway manages the environment and its configuration. Together, they separate the agent's requests from the infrastructure's decision to allow them.",
+      },
+      {
+        type: "paragraph",
+        text: "Another important feature is credential protection. Rather than exposing real API keys directly to an agent, credentials can be mediated by the system and made available only for approved destinations. This reduces the risk of secrets being disclosed through manipulated agent behaviour.",
+      },
+      {
+        type: "heading",
+        text: "Where sandboxing falls short",
+      },
+      {
+        type: "paragraph",
+        text: "Sandboxing controls access to resources, but it does not necessarily determine whether an individual action is appropriate. An agent might be allowed to contact an internal service yet still send the wrong information to the wrong recipient.",
+      },
+      {
+        type: "paragraph",
+        text: "This distinction is important: permission to access a resource is not the same as authorisation to perform every action involving it. Effective agent security needs to consider both.",
+      },
+      {
+        type: "heading",
+        text: "Connecting this to Barrier",
+      },
+      {
+        type: "paragraph",
+        text: "This is one of the problems I am exploring through Barrier, my experimental authorisation gateway for AI agents. Its focus is on independently evaluating proposed actions before they are executed. Rather than replacing sandboxing, this approach could complement it: sandboxing constrains the environment, while action-level authorisation evaluates what the agent is attempting to do.",
+      },
+      {
+        type: "heading",
+        text: "Conclusion",
+      },
+      {
+        type: "paragraph",
+        text: "NVIDIA OpenShell demonstrates why agent security cannot rely entirely on model instructions. Independent enforcement, restricted permissions and credential isolation provide important layers of protection. As agents gain more autonomy, the distinction between what they can access and what they are authorised to do becomes increasingly important.",
       },
     ],
   },
-  */
 ]
 
 export function readingMinutes(writing: Writing): number {

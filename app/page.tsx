@@ -453,6 +453,79 @@ function Experience() {
   )
 }
 
+function Writings() {
+  return (
+    <section id="writings" className="mt-28 scroll-mt-20">
+      <Reveal>
+        <h2 className="text-3xl font-bold sm:text-5xl">Writings</h2>
+        <p className="mt-4 max-w-2xl text-[var(--muted)]">
+          Technical explorations, ideas, and essays documenting what I learn
+          and discover along the way.
+        </p>
+      </Reveal>
+
+      {writings.length === 0 ? (
+        <div className="card mt-8 p-6">
+          <p className="font-mono text-xs text-[var(--accent)]">
+            COMING SOON
+          </p>
+          <p className="mt-2 text-[var(--muted)]">
+            New articles and explorations are currently in the works.
+          </p>
+        </div>
+      ) : (
+        <div className="mt-8 grid gap-5 md:grid-cols-2">
+          {writings.map((writing) => (
+            <Reveal key={writing.slug}>
+              <article className="card flex h-full flex-col p-6">
+                <p className="font-mono text-xs text-[var(--accent)]">
+                  {writing.category} · {writing.date}
+                </p>
+
+                <h3 className="mt-3 text-xl font-bold">
+                  <Link
+                    href={`/writings/${writing.slug}`}
+                    className="transition-colors hover:text-[var(--accent)]"
+                  >
+                    {writing.title}
+                  </Link>
+                </h3>
+
+                <p className="mt-3 text-sm leading-relaxed text-[var(--muted)]">
+                  {writing.description}
+                </p>
+
+                <div className="mt-5 flex flex-wrap gap-2 font-mono text-xs text-[var(--muted)]">
+                  {writing.tags.map((tag) => (
+                    <span
+                      key={tag}
+                      className="rounded-full border border-[var(--line)] px-2.5 py-1"
+                    >
+                      {tag}
+                    </span>
+                  ))}
+                </div>
+
+                <div className="mt-auto flex items-center justify-between pt-6 font-mono text-xs">
+                  <span className="text-[var(--muted)]">
+                    {readingMinutes(writing)} min read
+                  </span>
+
+                  <Link
+                    href={`/writings/${writing.slug}`}
+                    className="text-[var(--accent2)] hover:text-[var(--accent)]"
+                  >
+                    Read article →
+                  </Link>
+                </div>
+              </article>
+            </Reveal>
+          ))}
+        </div>
+      )}
+    </section>
+  )
+}
 
 function FavouriteReads() {
   return (
@@ -565,6 +638,7 @@ export default function Home() {
         <Projects />
         <Achievements />
         <Experience />
+        <Writings />
         <FavouriteReads />
 
         <section id="story" className="mt-28 scroll-mt-20">
