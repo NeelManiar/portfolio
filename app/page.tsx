@@ -7,6 +7,8 @@ import Image from "next/image"
 import { createPortal } from "react-dom"
 import { projects, achievements, experience, contact, story, books } from "@/data"
 import type { Project } from "@/data"
+import Link from "next/link"
+import { writings, readingMinutes } from "@/lib/writings"
 
 const links = [
   { id: "projects", label: "Projects" },
@@ -14,6 +16,8 @@ const links = [
   { id: "experience", label: "Work Experience" },
   { id: "contact", label: "Contact" },
   { id: "reads", label: "Reads" },
+  { id: "writings", label: "Writings" },
+
 ]
 
 const terminalLines = [
