@@ -118,6 +118,51 @@ export const writings: Writing[] = [
       },
     ],
   },
+  
+
+{
+  slug: "ai-in-healthcare",
+  title: "AI in Healthcare",
+  date: "10 December 2026",
+  category: "Early Essays",
+  description:
+    "An essay on the emerging role of artificial intelligence, machine learning and robotics in healthcare, originally written in Grade 6.",
+  tags: [
+    "Artificial Intelligence",
+    "Healthcare",
+    "Machine Learning",
+    "Early Writing"
+  ],
+  blocks: [
+    {
+      type: "callout",
+      title: "From the Archive",
+      text:
+        "Originally written in Grade 6. Reprinted on 10 December 2026. Minor grammatical, spelling and punctuation corrections have been made while preserving the original ideas and overall structure."
+    },
+    {
+      type: "paragraph",
+      text:
+        "Healthcare is a very diverse field, with many developments and inventions taking place. One of the breakthroughs that the entire field is looking to embrace is Artificial Intelligence (AI). From pharmaceuticals to surgery, organisations across the healthcare industry have begun exploring AI and identifying ways to apply it to their specific needs. As healthcare is such a vast field, it also has the potential to create career opportunities for technology enthusiasts and many others. Technology is advancing rapidly, opening up career paths for those who want to contribute to a technological revolution in healthcare."
+    },
+    {
+      type: "paragraph",
+      text:
+        "Many tools, including robotics and AI powered by Machine Learning (ML), are helping healthcare achieve its goals. AI is helping improve the success of surgeries, while robotics is assisting medical professionals in various procedures."
+    },
+    {
+      type: "paragraph",
+      text:
+        "Pharmaceutical companies are also benefiting greatly from AI and data. AI helps researchers gather and analyse large amounts of data when developing medicines and studying their potential side effects. This information can help them develop medicines that treat diseases more effectively. For example, the development of vaccines against COVID-19 involved months of research, data analysis and testing. Companies such as Pfizer, AstraZeneca, and Johnson & Johnson devoted considerable resources to developing vaccines."
+    },
+    {
+      type: "paragraph",
+      text:
+        "A leading figure in healthcare also expressed his views on the subject, highlighting how technology can benefit the field. Shailesh Shrikhande, Deputy Director and Head of Cancer Surgery at Tata Memorial Hospital, stated that medical technology is the future of healthcare. He highlighted its potential to create employment opportunities and explained how technologies such as AI, ML, the Internet of Things (IoT) and robotics are revolutionising healthcare."
+    }
+  ]
+},
+
 ]
 
 export function readingMinutes(writing: Writing): number {
