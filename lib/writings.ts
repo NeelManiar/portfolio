@@ -119,7 +119,6 @@ export const writings: Writing[] = [
     ],
   },
   
-
 {
   slug: "ai-in-healthcare",
   title: "AI in Healthcare",
@@ -159,6 +158,107 @@ export const writings: Writing[] = [
       type: "paragraph",
       text:
         "A leading figure in healthcare also expressed his views on the subject, highlighting how technology can benefit the field. Shailesh Shrikhande, Deputy Director and Head of Cancer Surgery at Tata Memorial Hospital, stated that medical technology is the future of healthcare. He highlighted its potential to create employment opportunities and explained how technologies such as AI, ML, the Internet of Things (IoT) and robotics are revolutionising healthcare."
+    },
+    {
+      type: "paragraph",
+      text: "— By Neel Maniar"
+    }
+  ]
+},
+
+{
+  slug: "all-about-okrs",
+  title: "All About OKRs",
+  date: "10 December 2026",
+  category: "Early Essays",
+  description:
+    "An introduction to Objectives and Key Results (OKRs), exploring how organisations use goal-setting frameworks to improve alignment, accountability and productivity. Originally written in Grade 6.",
+  tags: [
+    "OKRs",
+    "Entrepreneurship",
+    "Business Strategy",
+    "Goal Setting",
+    "Early Writing"
+  ],
+  blocks: [
+    {
+      type: "callout",
+      title: "From the Archive",
+      text:
+        "Originally written in Grade 6. Reprinted on 10 December 2026. Minor grammatical, spelling and factual corrections have been made while preserving the original ideas and overall structure."
+    },
+    {
+      type: "paragraph",
+      text:
+        "OKRs are a goal-setting strategy used by many successful companies around the world, including Google and Intel. These companies consider this framework an important part of their success. The approach has helped many individuals and organisations work towards achieving their goals. Even business leader Larry Page once remarked that he wished he had known about this strategy 19 years earlier, when Google was founded."
+    },
+    {
+      type: "paragraph",
+      text:
+        "So, what is this strategy that some of the most influential people in the business world recommend? It is known as Objectives and Key Results (OKRs). The concept was developed by Andy Grove, the former CEO of Intel. OKRs are a goal-setting framework used by individuals, teams and organisations. They help define clear objectives and measurable results. They can also turn good ideas into effective execution and reduce disagreements between teams by ensuring that everyone understands their responsibilities."
+    },
+    {
+      type: "paragraph",
+      text:
+        "When employees set individual OKRs that align with the company's goals, it can improve coordination and accountability. Everyone understands what they are expected to achieve and how their work contributes to the organisation. This can lead to better productivity and fewer misunderstandings."
+    },
+    {
+      type: "paragraph",
+      text:
+        "John Doerr, an author, venture capitalist and entrepreneur who invested in companies such as Google and Amazon, helped introduce the OKR framework to Google. He also wrote a book titled Measure What Matters, in which he explains the framework and shares examples of organisations that have adopted it."
+    },
+    {
+      type: "paragraph",
+      text:
+        "Having worked at Intel alongside Andy Grove, John Doerr gained valuable experience in how the company implemented OKRs. He later introduced the framework to several business leaders, including Larry Page and Sergey Brin at Google. The framework helped organisations establish clear goals, measure progress and coordinate their efforts as they grew."
+    },
+    {
+      type: "paragraph",
+      text:
+        "The book highlights why OKRs can be useful for start-ups as well as large corporations. Reading it can help people understand how to manage organisational goals and work more effectively."
+    },
+    {
+      type: "heading",
+      text: "Companies associated with OKRs"
+    },
+    {
+      type: "paragraph",
+      text:
+        "Several well-known companies are commonly associated with the use of OKRs. Examples mentioned in discussions of the framework include:"
+    },
+    {
+      type: "list",
+      items: [
+        "Google",
+        "YouTube",
+        "Netflix",
+        "Adobe",
+        "Dell",
+        "Intel",
+        "Microsoft",
+        "Deloitte",
+        "Facebook",
+        "LinkedIn"
+      ]
+    },
+    {
+      type: "paragraph",
+      text:
+        "However, as we know, every coin has two sides. Similarly, OKRs also have some disadvantages."
+    },
+    {
+      type: "paragraph",
+      text:
+        "For example, if every team creates its own OKRs without considering the organisation's overall priorities, alignment can be lost. Additionally, if employees do not receive sufficient training, they may become confused about how to define and measure their OKRs. Questions such as how specific an objective should be and which key results should be measured can make implementation challenging."
+    },
+    {
+      type: "paragraph",
+      text:
+        "Therefore, although OKRs can be a useful goal-setting framework, organisations need to implement them carefully and ensure that everyone understands how they work."
+    },
+    {
+      type: "paragraph",
+      text: "— By Neel Maniar"
     }
   ]
 },
