@@ -105,18 +105,34 @@ function Nav() {
   const [progress, setProgress] = useState(0)
 
   useEffect(() => {
-    const onScroll = () => {
-      const page = document.documentElement
-      setProgress((page.scrollTop / (page.scrollHeight - page.clientHeight)) * 100)
-      let current = ""
-      links.forEach((l) => {
-        if (document.getElementById(l.id)!.getBoundingClientRect().top < 140) current = l.id
-      })
-      setActive(current)
-    }
-    window.addEventListener("scroll", onScroll)
-    return () => window.removeEventListener("scroll", onScroll)
-  }, [])
+  const onScroll = () => {
+    const page = document.documentElement
+    const scrollableHeight = page.scrollHeight - page.clientHeight
+
+    setProgress(
+      scrollableHeight > 0
+        ? (page.scrollTop / scrollableHeight) * 100
+        : 0
+    )
+
+    let current = ""
+
+    links.forEach((l) => {
+      const section = document.getElementById(l.id)
+
+      if (section && section.getBoundingClientRect().top < 140) {
+        current = l.id
+      }
+    })
+
+    setActive(current)
+  }
+
+  window.addEventListener("scroll", onScroll)
+  onScroll()
+
+  return () => window.removeEventListener("scroll", onScroll)
+}, [])
 
   return (
     <nav className="sticky top-0 z-20 border-b border-[var(--line)] bg-[var(--bg)]/80 backdrop-blur">

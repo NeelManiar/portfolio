@@ -118,6 +118,62 @@ export const writings: Writing[] = [
       },
     ],
   },
+
+{
+  slug: "machine-learning-notes",
+  title: "Machine Learning Notes",
+  date: "17 December 2026",
+  category: "Technical Exploration",
+  description:
+    "A growing collection of personal notes documenting my journey through machine learning, starting with the fundamentals and building an understanding of concepts in my own words.",
+  tags: [
+    "Machine Learning",
+    "Artificial Intelligence",
+    "Foundations",
+    "Learning Notes",
+  ],
+  sources: [
+    {
+      label: "View the GitHub Repository",
+      url: "https://github.com/NeelManiar/Machine-Learning-Notes",
+    },
+  ],
+  blocks: [
+    {
+      type: "paragraph",
+      text: "Machine learning is a field I want to understand from the ground up, rather than simply learn how to use through existing libraries and tools. I started this repository to document that process, build a strong foundation, and create a reference I can return to as I explore more advanced concepts.",
+    },
+    {
+      type: "heading",
+      text: "Learning from the fundamentals",
+    },
+    {
+      type: "paragraph",
+      text: "The notes cover concepts as I learn them, with explanations written in my own words and based on my understanding. My focus is on understanding the reasoning behind different techniques, how they work, and where they can be applied.",
+    },
+    {
+      type: "heading",
+      text: "Why I created this repository",
+    },
+    {
+      type: "paragraph",
+      text: "I believe that understanding the fundamentals matters just as much as being able to implement a model. Writing concepts down forces me to organise my thoughts, identify gaps in my understanding, and explain technical ideas clearly.",
+    },
+    {
+      type: "heading",
+      text: "An ongoing project",
+    },
+    {
+      type: "paragraph",
+      text: "This repository is a work in progress. As I continue learning, I will expand the notes, revisit earlier explanations, and add new concepts. It is a record of my learning journey rather than a finished textbook.",
+    },
+    {
+      type: "callout",
+      title: "Explore the repository",
+      text: "The complete notes and future updates are available on GitHub. Feel free to explore, use them as a learning reference, or suggest improvements.",
+    },
+  ],
+},
   
 {
   slug: "ai-in-healthcare",

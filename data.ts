@@ -39,6 +39,7 @@ export const projects: Project[] = [
     link: "https://barrierlabs.streamlit.app/",
     featured: true,
   },
+  /*
   {
   title: "Backlog Killer (WIP)",
   images: ["/images/BK1.png", "/images/BK2.png", "/images/BK3.png", "/images/BK4.png"],
@@ -47,6 +48,7 @@ export const projects: Project[] = [
   tags: ["AI", "Education", "Mobile Development", "WIP"],
   featured: true,
 },
+*/
   {
     title: "AI Startups Performance Analysis",
     images: ["/images/ai-startups-1.jpg", "/images/ai-startups-2.jpg", "/images/ai-startups-3.jpg"],
